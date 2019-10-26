@@ -1,0 +1,1 @@
+![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/3.0/88x31.png) - (CC)2019 by Elwe Thor
